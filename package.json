@@ -1,0 +1,13 @@
+{
+  "name": "cartas-para-alma",
+  "version": "1.1.0",
+  "description": "Landing page para o SaaS Cartas para Alma - Plataforma para terapeutas",
+  "main": "index.html",
+  "scripts": {
+    "start": "start index.html",
+    "dev": "start index.html"
+  },
+  "keywords": ["saas", "terapia", "landing-page", "cartas"],
+  "author": "",
+  "license": "ISC"
+}
